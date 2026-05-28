@@ -4,9 +4,8 @@ Análisis de datos turísticos para visualizar histogramas informativos sobre cl
 ### Marco Vinicio Guapi Guapi
  
 # 1. Introducción
-En la actualidad la modernización tecnología en todos los ámbitos se encuentra en un auge de crecimiento debido al crecimiento in medido de la Inteligencia artificial y las herramientas que han surgido a partir de estos, Debido a ello es fundamental incursionar eh incluir soluciones basadas en AI o con herramientas que permitan aprovechar los recursos datos que poseen las empresas para generar valor mediante el análisis y visualización estadísticas de datos relevantes permitan tomar decisiones de negocio que encaminen en el bienestar de la entidad que lo aplique. 
-El turismo es el ámbito de estudio objetivo para nuestro proyecto ya que es un ámbito crucial en el Ecuador ya que a partir de estos muchos sectores generan economía que sostiene familias y ciudades enteras.
-Por ello, para nuestro proyecto se utiliza fuentes de datos turísticos y climas con el cual realizaremos el proceso pertinente desde la selección, limpieza, procesamiento y análisis de datos. Además, realizaremos la visualización estadística de información útil.
+
+En la actualidad la modernización tecnología en todos los ámbitos se encuentra en un auge de crecimiento debido al crecimiento in medido de la Inteligencia artificial y las herramientas que han surgido a partir de estos, Debido a ello es fundamental incursionar e incluir soluciones basadas en AI o con herramientas que permitan aprovechar los recursos datos que poseen las empresas para generar valor mediante el análisis y visualización estadísticas de datos relevantes permitan tomar decisiones de negocio que encaminan en el bienestar de la entidad que lo aplique. El turismo es el ámbito de estudio objetivo para nuestro proyecto ya que es un ámbito crucial en el Ecuador ya que a partir de estos muchos sectores generan economía que sostiene familias y ciudades enteras. Por ello, para nuestro proyecto se utilizan fuentes de datos turísticos y climas con el cual realizaremos el proceso pertinente desde la selección, limpieza, procesamiento y análisis de datos. Además, realizaremos la visualización estadística de información útil.
 
 ## Palabras clave: Histogramas, Turismo, Colab, Pandas
 
