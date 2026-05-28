@@ -1,5 +1,5 @@
 # Título
-Análisis de datos turísticos para visualizar histogramas informativos sobre clima y ganancias generadas por país, mediante herramientas libre y colaborativas.
+Análisis de datos turísticos para visualizar histogramas informativos sobre clima y visitantes por país, mediante herramientas libre y colaborativas.
 
 ### Marco Vinicio Guapi Guapi
  
@@ -10,7 +10,7 @@ En la actualidad la modernización tecnología en todos los ámbitos se encuentr
 ## Palabras clave: Histogramas, Turismo, Colab, Pandas
 
 **Objetivo general**
-Análisis de datos turísticos para visualizar histogramas informativos sobre clima y las ganancias generadas por país, mediante herramientas libres y colaborativas
+Análisis de datos turísticos para visualizar histogramas informativos sobre clima y visitantes por país, mediante herramientas libres y colaborativas
 
 # 2. Marco Teórico
 Para el desarrollo del presente trabajo de análisis y visualización de datos se utilizó un conjunto de herramientas de software libre. A continuación, se describe cada una de ellas:
@@ -216,7 +216,7 @@ Gráfico
 
 # 6.  Conclusiones
 
-En conclusión, se utilizaron diferentes herramientas libres y de trabajo colaborativo que nos sirvieron durante todo el flujo del análisis de datos, desde la selección de los archivos hasta la visualización final. Además, se integraron dos fuentes de información provenientes de distintos orígenes (un archivo CSV y una base de datos): una con datos de turismo y otra con datos climáticos. A partir de estas dos fuentes realizamos una unión (merge) para efectuar análisis enfocados por país. Como resultado, obtuvimos tres gráficos que nos ayudan a entender de manera visual tendencias importantes, como el clima y las ganancias generadas.
+En conclusión, se utilizaron diferentes herramientas libres y de trabajo colaborativo que nos sirvieron durante todo el flujo del análisis de datos, desde la selección de los archivos hasta la visualización final. Además, se integraron dos fuentes de información provenientes de distintos orígenes (un archivo CSV y una base de datos): una con datos de turismo y otra con datos climáticos. A partir de estas dos fuentes realizamos una unión (merge) para efectuar análisis enfocados por país. Como resultado, obtuvimos tres gráficos que nos ayudan a entender de manera visual tendencias importantes, como el clima y visitantes por país.
 
 Finalizo este trabajo con mucha motivación, ya que me enfrenté a retos como la búsqueda de datos, el trabajo con formatos diferentes y la consolidación de los mismos. Recalco que las herramientas utilizadas y el desarrollo de este proyecto me servirán de mucha ayuda, formando una gran base de conocimiento para futuros proyectos.
 
