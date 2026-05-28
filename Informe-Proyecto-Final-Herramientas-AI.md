@@ -35,3 +35,23 @@ Para la etapa de visualizar el análisis de los datos es necesario la implementa
 
 **Bokeh:** es una librería de visualización interactiva diseñada para la presentación en navegadores modernos. Por lo tanto, su principal objetivo es permitir la creación de gráficos versátiles, elegantes e interactivos manteniendo la rapidez y el alto rendimiento aun con conjuntos de datos de gran volumen.
 Entre sus características principales destaca el permitir la construcción de visualizaciones estadísticas complejas, dashboards y aplicaciones de datos interactivas utilizando únicamente código Python (Bokeh Development Team, 2026). 
+# 2. 5. Control de versiones
+El control de versiones es fundamental en cualquier desarrollo al permitir tener un rastro de modificaciones y garantizar que nuestros cambios sean recuperables o restaurables aun punto requerido en caso de ser necesario.
+Es preciso destacar que para nuestro proyecto se analizó desde dos puntos de vista diferente los cuales son el almacenamiento de todos los recursos del proyecto en este caso encaja la utilización de GitHub. Por otro lado, es requerido tener un historial de cambios de nuestro notebook, en este caso nos ayuda Google Colab ya que integra una funcionalidad que registra un historial de cambios.
+
+**Google Colab:** Esta herramienta aparte de las características mencionadas previamente tiene muchas funcionalidades integradas a ella, la más relevante en esta sección es el registro histórico de cambios al cual podemos acceder desde su menú. Esta funcionalidad tiene la capacidad de mostrar un historial de cambios el mismo en caso de ser necesario podemos selección a nuestro criterio y abrirlo en un nuevo Colab o restaurar a esa versión. Por otra parte, nos permite el versionamiento directo de nuestro notebook con el repositorio de Github.
+
+**GitHub:** Es una plataforma de alojamiento en la nube orientada al desarrollo de software colaborativo y al control de versiones, construida sobre el sistema Git. Además, permite a los desarrolladores almacenar el código fuente de sus proyectos en repositorios, registrar el historial detallado de cambios y facilitar el trabajo en equipo de manera estructurada (GitHub, 2026).
+# 3. Dataset Utilizado
+Para el cumplimiento de nuestro objetivo, se realizó una búsqueda en diferentes repositorios de conjuntos de datos (datasets) libres, habilitados por la comunidad de ciencia de datos e inteligencia artificial. El desarrollo de nuestro proyecto se enfocó en la búsqueda de datos relacionados con el turismo y, como segundo punto, con el clima, ambos categorizados por país. Para ello, consultamos repositorios de datos de acceso libre como Kaggle y Hugging Face. Como resultado, en Kaggle se encontraron las dos fuentes de datos necesarias para el proyecto, a las cuales se accedió mediante la creación de una cuenta.
+# 3. 1. Dataset Turism
+Este dataset se encuentra publicado en la plataforma Kaggle el cual es de libre acceso y cuenta con un archivo CSV para su descarga. Además, este dataset está estructurado por las siguientes siete columnas. Es importante recalcar que es data generada aleatoriamente. Es decir, es data sintética (Kaggle, 2026; Shaik, 2024):
+* **Location:** Cadenas de texto aleatorias de 10 caracteres.
+* **Country:** País seleccionado al azar desde una lista predeterminada.
+* **Category:** Categorías turísticas (por ejemplo: histórico, playa, etc.).
+* **Visitors:** Números enteros aleatorios que representan la cantidad de visitantes.
+* **Rating:** Números decimales (flotantes) aleatorios entre 1.0 y 5.0 para la calificación.
+* **Revenue:** Números decimales aleatorios que representan los ingresos.	Accommodation_Available: Valores de texto (Sí/No) que indican la disponibilidad de alojamiento.
+# 3. 2. Dataset World Wheater Repository
+La segunda fuente de datos hace referencia a datos climáticos segmentados por país, de igual manera esta dataset se ubicó en la plataforma de Kaggle publicado por la comunidad. Este conjunto de datos documenta las condiciones meteorológicas de las capitales mundiales desde el 29 de agosto de 2023. Su valor principal radica en que permite analizar patrones climáticos globales, explorar tendencias ambientales y comprender cómo interactúan distintos fenómenos meteorológicos.El dataset estructura su información en más de 40 variables o tipos de datos específicos. Entre las características se incluyen la temperatura, la velocidad, dirección del viento, la presión atmosférica, las precipitaciones, la humedad, la visibilidad y diversos indicadores 
+
