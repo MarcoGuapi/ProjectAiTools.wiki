@@ -191,7 +191,6 @@ temp_by_country = temp_by_country.sort_values('temperature_celsius', ascending=F
 print("Temperatura promedio por país:")
 print(temp_by_country)
 
-# Crear gráfico
 source = ColumnDataSource(temp_by_country)
 
 p = figure(x_range=temp_by_country['Country'],
