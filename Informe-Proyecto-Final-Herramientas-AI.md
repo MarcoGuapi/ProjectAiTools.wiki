@@ -53,5 +53,12 @@ Este dataset se encuentra publicado en la plataforma Kaggle el cual es de libre 
 * **Rating:** Números decimales (flotantes) aleatorios entre 1.0 y 5.0 para la calificación.
 * **Revenue:** Números decimales aleatorios que representan los ingresos.	Accommodation_Available: Valores de texto (Sí/No) que indican la disponibilidad de alojamiento.
 # 3. 2. Dataset World Wheater Repository
-La segunda fuente de datos hace referencia a datos climáticos segmentados por país, de igual manera esta dataset se ubicó en la plataforma de Kaggle publicado por la comunidad. Este conjunto de datos documenta las condiciones meteorológicas de las capitales mundiales desde el 29 de agosto de 2023. Su valor principal radica en que permite analizar patrones climáticos globales, explorar tendencias ambientales y comprender cómo interactúan distintos fenómenos meteorológicos.El dataset estructura su información en más de 40 variables o tipos de datos específicos. Entre las características se incluyen la temperatura, la velocidad, dirección del viento, la presión atmosférica, las precipitaciones, la humedad, la visibilidad y diversos indicadores 
+La segunda fuente de datos hace referencia a datos climáticos segmentados por país, de igual manera esta dataset se ubicó en la plataforma de Kaggle publicado por la comunidad. Este conjunto de datos documenta las condiciones meteorológicas de las capitales mundiales desde el 29 de agosto de 2023. Su valor principal radica en que permite analizar patrones climáticos globales, explorar tendencias ambientales y comprender cómo interactúan distintos fenómenos meteorológicos.El dataset estructura su información en más de 40 variables o tipos de datos específicos. Entre las características se incluyen la temperatura, la velocidad, dirección del viento, la presión atmosférica, las precipitaciones, la humedad, la visibilidad y diversos indicadores de calidad del aire (Kaggle, 2026; Nidula, 2026).
+# 4. Descripción de los pasos realizados
+## Creación de ambiente para nuestro proyecto
+Al centrarnos en la portabilidad, replicabilidad y el trabajo colaborativo de nuestro proyecto se definió el uso de Google colab para el desarrollo de nuestra solución. 
+Comenzamos creando una cuenta en Google si no lo disponemos. A continuación procedemos a realizar la creación de un notebook como se muestra a continuación. 
+
+## Configuración de ambiente para el almacenamiento de datos
+
 
