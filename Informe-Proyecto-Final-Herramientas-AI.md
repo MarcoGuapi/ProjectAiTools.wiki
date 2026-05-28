@@ -215,6 +215,18 @@ Gráfico
 
 <img width="699" height="400" alt="Screenshot 2026-05-28 at 9 16 06 AM" src="https://github.com/user-attachments/assets/e67f3331-db59-4dcb-9c6e-b388f44600f3" />
 
+# 6.  Conclusiones
 
 
 
+# 7. Bibliografía
+
+Bokeh Development Team. (2026). Boken. https://bokeh.org/
+Deutsche Nationalbibliothek. (2019). CSV Comma separated values. https://www.dnb.de/EN/Professionell/Metadatendienste/Exportformate/CSV/csv.html?nn=58378#doc316472bodyText1
+GitHub. (2026). GitHub. https://github.com
+Google. (2026). Google Colab. https://colab.research.google.com/?hl=es
+Kaggle. (2026). Kaggle. Tourism Dataset. https://www.kaggle.com
+Nidula, E. (2026). World Weather Repository. https://www.kaggle.com/datasets/nelgiriyewithana/global-weather-repository
+Python. (2026). SqLite3. https://docs.python.org/es/3/library/sqlite3.html
+Shaik, M. (2024). Tourism Dataset. https://www.kaggle.com/datasets/umeradnaan/tourism-dataset?resource=download
+The pandas development team. (2025). Python Data Analysis Library. https://pandas.pydata.org/
