@@ -111,6 +111,26 @@ Antes de ejecutar la unión, se realizó una depuración para eliminar filas dup
 <img width="767" height="231" alt="Screenshot 2026-05-28 at 9 01 00 AM" src="https://github.com/user-attachments/assets/22b11786-7062-4010-92f9-db247ba8dab9" />
 
 
+### Lectura de la Segunda Fuente de Datos
+
+A continuación, se procedió a realizar la lectura de la segunda fuente de datos. A diferencia del dataset anterior, este conjunto de información no requiere de procesos adicionales de almacenamiento o gestión en la base de datos local. Asimismo, para los fines de este análisis, no es un requisito que el campo `Country` contenga valores únicos en esta etapa.
+
+<img width="822" height="212" alt="Screenshot 2026-05-28 at 9 02 59 AM" src="https://github.com/user-attachments/assets/6e4799e1-4114-4301-8109-98479832d31e" />
+
+### Integración de Fuentes de Datos (*Merge*)
+
+Se realizó la unión de ambos conjuntos de datos utilizando el método `merge` de la librería `pandas`. En los parámetros de la función, se especificó en primer lugar el dataset climáticos y, en segundo lugar, el dataset de turismo; posteriormente, se definieron las columnas clave que el algoritmo debe considerar para efectuar el acoplamiento. Como resultado de esta operación, se obtuvo un nuevo `DataFrame` unificado.
+<img width="744" height="640" alt="Screenshot 2026-05-28 at 9 03 47 AM" src="https://github.com/user-attachments/assets/3d9f522c-25bf-4dc6-ae29-5fcc0650fe91" />
+
+### Visualización de Datos con Bokeh
+
+A partir de este punto, se dispone de una única fuente de datos consolidada mediante la operación de acoplamiento (*merge*). En esta sección, se procederá a realizar la visualización de los datos aplicando gráficos bajo criterios personales.
+
+Como primer elemento visual, se presenta una tabla interactiva que consolida la lista de datos turísticos junto con las variables climáticas, implementada mediante la librería `Bokeh`.
+
+
+
+
 
 
 
