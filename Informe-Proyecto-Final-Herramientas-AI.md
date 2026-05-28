@@ -126,10 +126,30 @@ Se realizó la unión de ambos conjuntos de datos utilizando el método `merge` 
 
 A partir de este punto, se dispone de una única fuente de datos consolidada mediante la operación de acoplamiento (*merge*). En esta sección, se procederá a realizar la visualización de los datos aplicando gráficos bajo criterios personales.
 
+
+# 5. Visualizaciones generadas
+
 Como primer elemento visual, se presenta una tabla interactiva que consolida la lista de datos turísticos junto con las variables climáticas, implementada mediante la librería `Bokeh`.
 
+```python
+output_notebook()
+source = ColumnDataSource(result_merge_df)
+columns = [
+    TableColumn(field="Location", title="Ubicación", width=150),
+    TableColumn(field="Country", title="País", width=100),
+    TableColumn(field="Category", title="Categoría", width=120),
+    TableColumn(field="Visitors", title="Visitantes", width=100),
+    TableColumn(field="Rating", title="Rating", width=80),
+    TableColumn(field="Revenue", title="Ingresos", width=120),
+    TableColumn(field="temperature_celsius", title="Temperatura", width=120)
+]
 
+data_table = DataTable(source=source, columns=columns, width=800, height=400)
 
+show(data_table)
+```
+Gráfico 
+<img width="796" height="414" alt="Screenshot 2026-05-28 at 9 12 24 AM" src="https://github.com/user-attachments/assets/8f308fa6-f708-4094-a5bd-ed38739222b0" />
 
 
 
