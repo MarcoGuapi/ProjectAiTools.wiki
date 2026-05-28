@@ -148,9 +148,72 @@ data_table = DataTable(source=source, columns=columns, width=800, height=400)
 
 show(data_table)
 ```
+
 Gráfico 
+
 <img width="796" height="414" alt="Screenshot 2026-05-28 at 9 12 24 AM" src="https://github.com/user-attachments/assets/8f308fa6-f708-4094-a5bd-ed38739222b0" />
 
+### Análisis de Visitantes por País (Histograma)
+
+Para la segunda representación visual, se analizó la distribución de países en función de su número de visitantes. Con el fin de cumplir con este requerimiento, se procedió a crear un nuevo `DataFrame` mediante el agrupamiento (*group by*) de los datos por la variable país, aplicando una función de agregación para sumar el total de visitantes de cada uno. Posteriormente, esta información consolidada se proyectó en el gráfico correspondiente.
+
+```python
+visitors_by_country = result_merge_df.groupby('Country')['Visitors'].sum().reset_index()
+
+source_pais = ColumnDataSource(visitors_by_country)
+
+p = figure(x_range=visitors_by_country['Country'],
+           title="Visitantes por Ubicación",
+           x_axis_label="Ubicación",
+           y_axis_label="Visitantes",
+           height=400,
+           width=600)
+
+p.vbar(x='Country', top='Visitors', source=source_pais,
+       width=0.5, color='steelblue', legend_label="Visitantes")
+
+p.xaxis.major_label_orientation = 45
+p.legend.location = "top_right"
+
+show(p)
+```
+Gráfico
+
+<img width="599" height="397" alt="Screenshot 2026-05-28 at 9 14 37 AM" src="https://github.com/user-attachments/assets/23b65ca1-ae0d-49c1-ba1f-b0a06cff7bc7" />
+
+### Análisis de Temperatura por País
+
+Por último, se realiza una visualización para comparar las temperaturas registradas en los diferentes países.
+
+```python
+temp_by_country = result_merge_df.groupby('Country')['temperature_celsius'].mean().reset_index()
+temp_by_country = temp_by_country.sort_values('temperature_celsius', ascending=False)
+
+print("Temperatura promedio por país:")
+print(temp_by_country)
+
+# Crear gráfico
+source = ColumnDataSource(temp_by_country)
+
+p = figure(x_range=temp_by_country['Country'],
+           title="Temperatura Promedio por País",
+           x_axis_label="País",
+           y_axis_label="Temperatura Promedio (°C)",
+           height=400,
+           width=700,
+           )
+
+p.vbar(x='Country', top='temperature_celsius', source=source,
+       width=0.5, color='coral', alpha=0.8)
+
+p.xaxis.major_label_orientation = 45
+
+show(p)
+```
+
+Gráfico
+
+<img width="699" height="400" alt="Screenshot 2026-05-28 at 9 16 06 AM" src="https://github.com/user-attachments/assets/e67f3331-db59-4dcb-9c6e-b388f44600f3" />
 
 
 
