@@ -1,1 +1,37 @@
-Welcome to the ProjectAiTools wiki!
+# Título
+Análisis de datos turísticos para visualizar histogramas informativos sobre clima y ganancias generadas por país, mediante herramientas libre y colaborativas.
+
+### Marco Vinicio Guapi Guapi
+ 
+# 1. Introducción
+En la actualidad la modernización tecnología en todos los ámbitos se encuentra en un auge de crecimiento debido al crecimiento in medido de la Inteligencia artificial y las herramientas que han surgido a partir de estos, Debido a ello es fundamental incursionar eh incluir soluciones basadas en AI o con herramientas que permitan aprovechar los recursos datos que poseen las empresas para generar valor mediante el análisis y visualización estadísticas de datos relevantes permitan tomar decisiones de negocio que encaminen en el bienestar de la entidad que lo aplique. 
+El turismo es el ámbito de estudio objetivo para nuestro proyecto ya que es un ámbito crucial en el Ecuador ya que a partir de estos muchos sectores generan economía que sostiene familias y ciudades enteras.
+Por ello, para nuestro proyecto se utiliza fuentes de datos turísticos y climas con el cual realizaremos el proceso pertinente desde la selección, limpieza, procesamiento y análisis de datos. Además, realizaremos la visualización estadística de información útil.
+
+## Palabras clave: Histogramas, Turismo, Colab, Pandas
+
+**Objetivo general**
+Análisis de datos turísticos para visualizar histogramas informativos sobre clima y las ganancias generadas por país, mediante herramientas libres y colaborativas
+
+# 2. Marco Teórico
+Para el desarrollo del presente trabajo de análisis y visualización de datos se utilizó un conjunto de herramientas de software libre. A continuación, se describe cada una de ellas:
+# 2. 1. Entorno de desarrollo
+Para el desarrollo de este proyecto se optó por la plataforma de Google Colab debido a su facilidad de uso el cual es basado en cuadernos de Jupyterlab. Además, es un servicio en la nube gratuito de Google. Permite escribir y ejecutar código de Python en el navegador sin la necesidad de configuraciones adicionales previas. Así también, facilita el acceso a recursos computacionales de manera dinámica. Es decir, si requerimos mayor capacidad computacional podemos ampliar los recursos de hardware como GPU (Google, 2026).
+# 2. 2. Base de datos y CSV
+Se ha planteado la utilización de dos fuentes de datos para nuestro proyecto, la primera fuente de datos es originaria de un archivo CSV y por otro lado una base de datos. Por esta razón, es necesario analizar cómo funciona cada uno de estos. 
+
+**SQLite3:** es una biblioteca que provee una base de datos relacional ligera, al ser una biblioteca basada en disco no requiere de un proceso de servidor por lo que funciona de manera independiente. El almacenamiento lo realiza de manera local mediante archivos que permiten el acceso a los datos mediante consultas SQL, es ideal para la creación de prototipos de aplicaciones que necesiten almacenamiento interno. Además, esta biblioteca es fácil de instalar y en Python suele venir instalado por defecto (Python, 2026). 
+
+**CSV:** Es un formato de archivo de texto plano que es utilizado para el almacenamiento de datos, números y textos. Donde, cada línea representa una fila de datos, los valores en este registro están separados por un carácter delimitador, por lo general es una coma (,) o en otros casos mediante punto y coma(;)  (Deutsche Nationalbibliothek, 2019).
+
+# 2. 3. Manipulación y análisis de datos
+
+Al ser nuestro proyecto enfocado al análisis de datos es requerido la utilización de una herramienta de código abierto (Open Source) y dentro del ecosistema de Python. Por esta razón, analizando el abanico de opciones se establece el uso de la librería más popular y soportada por la comunidad que es Pandas.
+
+**Pandas:** Es una herramienta de código abierto (Open Source) para el análisis y manipulación de datos construido sobre el lenguaje de programación Python. Es preciso destacar, que esta librería se ha consolidado como estándar en la industria para trabajar con datos estructurados. Esta herramienta permite trabajar con DataFrames que son estructuras de datos de alto rendimiento, permite trabajar con datos de múltiples fuentes desde archivos CSV hasta base de datos relacionales.
+Su característica principal destaca es su gran vertibilidad para el manejo eficiente de datos y la facilidad para remodelar, filtrar y agrupar grandes volúmenes de datos. Así también, se destaca por permitir realizar operaciones avanzadas entre fuentes de datos como el fusionar o unir (The pandas development team, 2025).
+# 2. 4. Visualización de datos
+Para la etapa de visualizar el análisis de los datos es necesario la implementación de una herramienta moderna, interactiva e intuitiva para la fácil interacción del usuario e interpretación de los resultados obtenidos. Por lo tanto, se planteó el uso de la Liberia Bokeh.
+
+**Bokeh:** es una librería de visualización interactiva diseñada para la presentación en navegadores modernos. Por lo tanto, su principal objetivo es permitir la creación de gráficos versátiles, elegantes e interactivos manteniendo la rapidez y el alto rendimiento aun con conjuntos de datos de gran volumen.
+Entre sus características principales destaca el permitir la construcción de visualizaciones estadísticas complejas, dashboards y aplicaciones de datos interactivas utilizando únicamente código Python (Bokeh Development Team, 2026). 
