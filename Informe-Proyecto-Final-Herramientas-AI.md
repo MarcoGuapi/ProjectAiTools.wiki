@@ -74,4 +74,21 @@ Por último copiamos y definimos todos los path donde requerimos realizar la lec
 * /content/drive/MyDrive/ToolsAIProject/weather/GlobalWeatherRepository.csv
 * /content/drive/MyDrive/ToolsAIProject/tourism_dataset.csv
 
+# Instalación de dependencias 
+Como punto de partida requerimos instalar las siguientes librerías las cuales son fundamentales para la ejecución de nuestro código.
+
+* Pandas: Librería utilizado para la lectura y modificación de nuestras fuentes de datos
+* Bokeh : Librería utilizado para mostrar los gráficos de barras
+
+<img width="399" height="79" alt="Screenshot 2026-05-28 at 8 53 41 AM" src="https://github.com/user-attachments/assets/78554363-7a21-4cb3-b711-aa85f69bd831" />
+# Importación de Librerías
+Se deben importar las siguientes librerías para el desarrollo del proyecto:
+* Sqlite3: Cabe mencionar que esta librería ya viene integrada en el entorno estándar de Python, por lo que no requiere instalación previa. Será utilizada para la creación y gestión de nuestra base de datos local, permitiendo el almacenamiento de una de nuestras fuentes de datos.
+* Pandas: Para lectura y escritura de archivos
+* Matplotlib: Se importan todas las dependencias necesarias de este módulo
+<img width="794" height="178" alt="Screenshot 2026-05-28 at 8 54 52 AM" src="https://github.com/user-attachments/assets/add8f326-b03b-4508-9322-c3559673b0a6" />
+
+
+
+
 
