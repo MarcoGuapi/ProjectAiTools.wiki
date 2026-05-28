@@ -58,7 +58,20 @@ La segunda fuente de datos hace referencia a datos climáticos segmentados por p
 ## Creación de ambiente para nuestro proyecto
 Al centrarnos en la portabilidad, replicabilidad y el trabajo colaborativo de nuestro proyecto se definió el uso de Google colab para el desarrollo de nuestra solución. 
 Comenzamos creando una cuenta en Google si no lo disponemos. A continuación procedemos a realizar la creación de un notebook como se muestra a continuación. 
+<img width="1508" height="760" alt="img_new_colab" src="https://github.com/user-attachments/assets/5e0ab7c6-9baf-4de9-a10a-1ded4aa3dc99" />
 
 ## Configuración de ambiente para el almacenamiento de datos
+Para el desarrollo de nuestra solución, procesamos diversas fuentes de datos y contamos con componentes que requieren almacenar información de manera persistente. Sin embargo, los recursos computacionales asignados a los proyectos de Google Colab (como el almacenamiento en disco y la memoria) son de naturaleza temporal, lo que significa que solo están disponibles mientras nuestro notebook se mantiene abierto y en ejecución.
+
+Debido a esto, es necesario buscar alternativas de almacenamiento externo. Afortunadamente, Google Colab permite extender sus funcionalidades integrándose con herramientas de terceros. Para cumplir nuestro objetivo, aprovecharemos la conexión directa con el almacenamiento de Google Drive. Para configurar esta integración, únicamente se requiere disponer de una cuenta de Google y, como buena práctica para trabajar de manera organizada, crear una carpeta específica a la cual accederemos directamente desde nuestro notebook.
+
+En el apartado izquierdo de nuestro notebook en Colab tenemos la opción de configurar la conexión.
+<img width="1032" height="498" alt="img_google_drive" src="https://github.com/user-attachments/assets/b21c1ed6-723b-45ea-8a7b-1cf3c8e90c11" />
+
+Por último copiamos y definimos todos los path donde requerimos realizar la lectura y escritura de nuestra solución.
+
+* /content/drive/MyDrive/ToolsAIProject/weather/wather.db
+* /content/drive/MyDrive/ToolsAIProject/weather/GlobalWeatherRepository.csv
+* /content/drive/MyDrive/ToolsAIProject/tourism_dataset.csv
 
 
