@@ -217,6 +217,9 @@ Gráfico
 
 # 6.  Conclusiones
 
+En conclusión, se utilizaron diferentes herramientas libres y de trabajo colaborativo que nos sirvieron durante todo el flujo del análisis de datos, desde la selección de los archivos hasta la visualización final. Además, se integraron dos fuentes de información provenientes de distintos orígenes (un archivo CSV y una base de datos): una con datos de turismo y otra con datos climáticos. A partir de estas dos fuentes realizamos una unión (merge) para efectuar análisis enfocados por país. Como resultado, obtuvimos tres gráficos que nos ayudan a entender de manera visual tendencias importantes, como el clima y las ganancias generadas.
+
+Finalizo este trabajo con mucha motivación, ya que me enfrenté a retos como la búsqueda de datos, el trabajo con formatos diferentes y la consolidación de los mismos. Recalco que las herramientas utilizadas y el desarrollo de este proyecto me servirán de mucha ayuda, formando una gran base de conocimiento para futuros proyectos.
 
 
 # 7. Bibliografía
